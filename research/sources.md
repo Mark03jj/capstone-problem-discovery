@@ -4,7 +4,7 @@
 ## S1 — Fastener Organization to Support the Factory of the Future
 
 - Author or organization: Grant Marumoto, Paola Montoya, and Austin Springer; Ingram School of Engineering, Texas State University, in collaboration with Philips.
-- Publication date: 2018 (approximate; verify the report's date if available).
+- Publication date: 2018
 - URL or DOI: https://gato-docs.its.txst.edu/jcr%3A00d987bd-b193-453a-bcb6-1d8f6482a1a0/I4.pdf
 - Date accessed: December 10, 2026.
 - Source type: Engineering project report.
