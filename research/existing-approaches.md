@@ -7,11 +7,7 @@ This document investigates three existing approaches to addressing my recommende
 
 ## Introduction
 
-Before investigating improvements to VEX hardware organization, it is important to understand how robotics teams already manage their components. Existing approaches include compartment organizers, categorized storage drawers, and separate team-level and shared inventory systems.
-
-These approaches should be evaluated fairly because they may already solve many organization problems.
-
----
+Before starting investigating improvements to VEX hardware organization, it is important to understand how robotics teams already manage their components. Existing approaches include compartment organizers, categorized storage drawers, and separate team-level and shared inventory systems.
 
 ## Approach 1: Compartment Storage Organizers
 
@@ -31,8 +27,6 @@ The second limitation is a possible trade-off that needs further investigation, 
 ### Evidence and Source
 S2 — How Does Your Team Organize?
 https://www.vexforum.com/t/how-does-your-team-organize/22068
-
----
 
 ## Approach 2: Categorized Drawers, Shelves, and Storage Bins
 
@@ -56,8 +50,6 @@ https://www.vexforum.com/t/organization-storage-for-a-team-at-a-school/48030
 S5 — Organizing Your Equipment?
 https://www.vexforum.com/t/organizing-your-equipment/125195
 
----
-
 ## Approach 3: Separate Team-Level Hardware from Shared Inventory
 
 ### Intended User and Context
@@ -76,8 +68,6 @@ The discussion does not establish whether this approach is affordable or practic
 ### Evidence and Source
 S4 — Torx vs Hex and Other Screwheads
 https://www.vexforum.com/t/torx-vs-hex-and-other-screwheads-poll/79078
-
----
 
 ## Comparison and Remaining Need
 
