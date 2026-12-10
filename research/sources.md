@@ -65,3 +65,76 @@ This source adds a classroom safety perspective to the investigation of cable or
 
 ### Effect on my thinking
 This source makes classroom cable management a more meaningful candidate because disorganized cables may create safety concerns as well as inconvenience. I still need evidence about how frequently this problem occurs in engineering classrooms.
+
+## S4 — Torx vs Hex and Other Screwheads
+
+- Author or organization: VEX Forum contributors, including cykaraptor and kmmohn.
+- Publication date: April 12–16, 2020.
+- URL: https://www.vexforum.com/t/torx-vs-hex-and-other-screwheads-poll/79078
+- Date accessed: December 10, 2026.
+- Source type: Robotics practitioner discussion.
+- Problem(s) investigated: Managing different types of VEX screws and hardware.
+
+### Relevant findings
+Participants discussed how their teams managed different screw types and tools. One contributor described a team system in which each team received a small compartment drawer box for sorting its parts, while shared team inventory was stored separately in larger drawer boxes.
+
+The contributor explained that teams did not return used fasteners to the shared team inventory. Only new stock was added to the shared drawers, helping keep the main inventory sorted by size.
+
+### Credibility and limitations
+This is a firsthand account from a robotics participant describing an actual team organization procedure. It is useful for understanding a possible existing approach. However, it represents one team's reported procedure and does not provide measurements proving its effectiveness.
+
+### Connection to other evidence
+This source provides another example of a parts-management system and supports the idea that keeping shared inventory organized requires procedures as well as storage containers.
+
+### Effect on my thinking
+This source challenged my original thinking. It showed that some teams already prevent mixed hardware by separating team-level parts from shared inventory. I need to investigate whether a sorting problem still exists in situations where components become mixed.
+
+---
+
+## S5 — Organizing Your Equipment?
+
+- Author or organization: VEX Forum contributors, including pzwe2020 and Gigahertz.t.
+- Publication date: May 8–10, 2024.
+- URL: https://www.vexforum.com/t/organizing-your-equipment/125195
+- Date accessed: December 10, 2026.
+- Source type: VEX robotics community discussion.
+- Problem(s) investigated: Organizing robotics equipment and small components.
+
+### Relevant findings
+Participants discussed organizing robotics equipment using categorized drawers, tool chests, and separate storage areas. One participant described using two nine-drawer tool chests, with specific drawers assigned to screws, spacers, standoffs, nuts, sensors, gears, wires, and other components.
+
+Another participant suggested using cardboard boxes with internal dividers as a low-cost organization method.
+
+### Credibility and limitations
+The discussion provides current practitioner examples from a VEX robotics community. However, it is informal and does not measure the time required to sort or retrieve hardware.
+
+### Connection to other evidence
+This source supports S2 and S3 by showing that robotics teams continue to use compartmentalized storage and categorized drawers.
+
+### Effect on my thinking
+This source reinforced the importance of affordable and organized hardware storage. It also showed that simple solutions may already work well, so I need to identify what remains difficult after these methods are used.
+
+---
+
+## S6 — Multimorbidity and Functional Limitations Among Adults 65 or Older, NHANES 2005–2012
+
+- Author or organization: Centers for Disease Control and Prevention, Preventing Chronic Disease.
+- Publication date: November 3, 2016.
+- URL: https://www.cdc.gov/pcd/issues/2016/16_0174a.htm
+- Date accessed: December 10, 2026.
+- Source type: Peer-reviewed government research article.
+- Problem(s) investigated: Physical and functional limitations among older adults.
+
+### Relevant findings
+The research reports that 18% of adults aged 65–74 and 30% of adults aged 75 or older had difficulty lifting or carrying objects. It also reports difficulty reaching overhead for 14% of adults aged 65–74 and 20% of adults aged 75 or older.
+
+The data came from the National Health and Nutrition Examination Survey from 2005–2012.
+
+### Credibility and limitations
+The article is peer-reviewed original research published by the CDC. However, the survey data are from an earlier period, and the findings do not identify one particular object or lifting task. The results also do not mean all older adults experience these difficulties.
+
+### Connection to other evidence
+This source provides statistical evidence for the general existence of lifting and reaching difficulties.
+
+### Effect on my thinking
+This source supports investigating lifting and reaching as a possible problem, but I need to narrow it to a particular everyday activity.
