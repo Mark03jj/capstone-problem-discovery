@@ -144,3 +144,56 @@ My tentative leading candidate is manual VEX hardware sorting because it connect
 My tentative backup is classroom cable management because it has a clear classroom context and government safety guidance.
 
 This decision is preliminary. Additional evidence about the frequency and consequences of VEX hardware sorting could change my recommendation.
+
+
+## Focused Problem Statement
+
+In VEX robotics classrooms and engineering workspaces, students may experience difficulty returning mixed screws, nuts, washers, and other small hardware components to their correct storage locations. This can require additional cleanup time and make components harder to locate during future projects. Existing approaches include compartment organizers, categorized drawers, and separate team inventories, but it is not yet established how effectively these approaches address mixed hardware after projects.
+
+## Main Investigation Question
+
+How does manually sorting mixed VEX hardware affect the time and organization required to maintain robotics classroom inventory?
+
+## Supporting Questions
+
+1. How frequently do VEX robotics students encounter mixed or misplaced screws, nuts, washers, and other small components?
+2. What storage systems and procedures do robotics teams currently use to organize and return hardware?
+3. What difficulties remain when students manually identify and sort mixed hardware?
+
+## Three Preliminary Success Measures
+
+1. **Sorting time:** Measure how long it takes to sort a defined collection of mixed hardware.
+2. **Sorting accuracy:** Measure how many components are returned to the correct categories.
+3. **Organization consistency:** Determine whether components remain correctly organized after repeated use.
+
+These are preliminary outcomes, not final numerical targets. Specific targets should be established after collecting baseline information.
+
+## Preliminary Capstone Compatibility
+
+### Output/Display
+A future system could potentially communicate its operating status or provide useful information to the user. The exact purpose of an output still needs investigation.
+
+### Manual User Input
+A future system could provide a way for the user to begin, pause, or control an operation. The specific input method has not been selected.
+
+### Automatic Sensing
+Automatic sensing may help detect when components are present or when an operation has occurred. The ability to distinguish different hardware types remains uncertain.
+
+### Actuators, Mechanisms, and Hardware
+A physical mechanism could potentially move or separate components. This category appears relevant to the general problem, but its practical scope needs investigation.
+
+### Logic, Processing, and Control
+A digital controller could potentially coordinate user input, sensing, and mechanical operation. The complexity of the required control system remains unknown.
+
+### Overall Compatibility
+A modest physical, digitally controlled prototype may be able to address part of the hardware-management problem. However, it is not yet established that all five required categories can have meaningful roles without artificially adding features.
+
+The project would need to remain within the approved controller, materials, purchased-parts budget, and safety requirements from the original capstone instructions. Teacher approval is needed before committing to a project direction.
+
+## Preliminary Scope and Risks
+
+- The investigation should focus on small VEX hardware components rather than every type of robotics material.
+- Different screw, nut, and washer sizes may make sorting more complicated.
+- A prototype should be evaluated using a controlled collection of parts.
+- Small components and moving mechanisms require appropriate safety precautions.
+- The eventual project must stay within the semester schedule and approved budget.
