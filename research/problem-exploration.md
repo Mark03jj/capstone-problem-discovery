@@ -23,6 +23,8 @@ I assume that manually sorting mixed VEX hardware is time-consuming for robotics
 ### 6. What evidence would confirm or challenge my assumptions?
 Research about fastener organization and parts management, published engineering projects, and information from robotics teams could help establish whether this problem occurs in other settings. Further evidence could include documented sorting times and information about how teams currently organize their hardware. Any interviews or structured observations would require teacher approval.
 
+- Source S1 documents an industrial fastener-management problem involving disorganized storage, replenishment time, and search costs. This is related to my VEX hardware sorting problem, but it does not prove that robotics students experience the same issue.
+
 ## Candidate Problem 2: Small-Object Lifting and Reaching
 
 ### Problem Description
@@ -46,6 +48,8 @@ I assume that some older adults experience difficulty lifting or reaching object
 ### 6. What evidence would confirm or challenge my assumptions?
 Government research and scholarly studies about physical limitations among older adults could help establish how common lifting and reaching difficulties are. Research about daily activities and existing accessibility approaches could also help identify which tasks are most affected. The problem may vary considerably between individuals, so it should not be assumed that all older adults experience the same difficulties.
 
+- Source S2 reports that some older adults have difficulty lifting, carrying, and reaching overhead. The study found that these difficulties were more common in the 75-and-older group than in the 65–74 group.
+
 ## Candidate Problem 3: Classroom Cable Management
 
 ### Problem Description
@@ -68,3 +72,5 @@ I assume that classrooms and engineering workspaces with multiple electronic dev
 
 ### 6. What evidence would confirm or challenge my assumptions?
 Research about cable management, observations of classroom workspaces with teacher approval, and information about existing cable organization methods.
+
+- Source S3 provides California classroom safety guidance about positioning or covering extension cords to prevent tripping. This supports the safety relevance of cable organization.
