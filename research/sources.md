@@ -44,3 +44,24 @@ This source provides statistical evidence that lifting and reaching difficulties
 
 ### Effect on my thinking
 This source supports the general existence of lifting and reaching difficulties among older adults. I need to narrow the problem to a specific everyday situation before deciding whether it is suitable for further investigation.
+
+## S3 — Physical Hazards in the Elementary Classroom
+
+- Author or organization: California Department of Education.
+- Publication date: Last reviewed October 2, 2026.
+- URL: https://www.cde.ca.gov/ci/pl/physicalhazardssci.asp
+- Date accessed: December 10, 2026.
+- Source type: Government educational safety guidance.
+- Problem(s) investigated: Classroom electrical safety and organization of cords and cables.
+
+### Relevant findings
+The California Department of Education explains that extension cords should only be used temporarily and should be positioned or covered to prevent tripping. It also identifies slips, trips, and falls as physical hazards that teachers should consider in classrooms, laboratories, and makerspaces.
+
+### Credibility and limitations
+This is guidance from the California Department of Education, making it relevant to school safety. However, it is not a research study measuring how often classroom cables become tangled or disorganized. It supports the importance of safe cable placement but does not establish how much time students lose because of cable management problems.
+
+### Connection to other evidence
+This source adds a classroom safety perspective to the investigation of cable organization. It shows that cable placement can affect more than appearance and convenience.
+
+### Effect on my thinking
+This source makes classroom cable management a more meaningful candidate because disorganized cables may create safety concerns as well as inconvenience. I still need evidence about how frequently this problem occurs in engineering classrooms.
