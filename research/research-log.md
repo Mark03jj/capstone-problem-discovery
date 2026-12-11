@@ -2,7 +2,7 @@
 
 This document records my research, findings, decisions, reflections, and next steps throughout the five-day Problem Discovery and Validation assignment.
 
-## Day 1 — December 5, 2026
+## Day 1 December 5, 2026
 
 ### Questions and searches
 I investigated three candidate problems: manual VEX hardware sorting, small-object lifting and reaching, and classroom cable management.
@@ -23,7 +23,7 @@ VEX hardware sorting remains my leading candidate because I have personally expe
 I will investigate the three problems further, look for additional independent sources, and examine how people currently address each problem.
 
 
-## Day 2 — December 7, 2026
+## Day 2 December 7, 2026
 
 ### Questions and searches
 I focused on learning more about VEX hardware organization and identifying who experiences the problem. I looked into how robotics teams store screws, nuts, washers, and other small components.
@@ -40,7 +40,7 @@ I also recognized that existing organizers may already solve some of these issue
 I will investigate existing organization methods and compare their advantages and disadvantages.
 
 
-## Day 3 — December 8, 2026
+## Day 3 December 8, 2026
 
 ### Questions and searches
 I investigated three existing approaches to VEX hardware organization: compartment organizers, categorized drawers and storage bins, and separate team-level and shared inventory.
@@ -55,7 +55,7 @@ I learned that there are already mulitple ways to organize VEX hardware. This ch
 I will compare my three candidate problems and decide which one has the strongest evidence and best potential for a semester long engineering investigation.
 
 
-## Day 4 — December 9, 2026
+## Day 4 December 9, 2026
 
 ### Questions and searches
 I compared all three candidate problems using evidence, consequences, access to information, existing approaches, semester scope, evaluation possibilities, safety, and capstone compatibility.
@@ -70,7 +70,7 @@ I decided to keep VEX hardware sorting as my leading candidate and classroom cab
 I will finalize my problem statement, investigation questions, preliminary success measures, and recommendation.
 
 
-## Day 5 — December 9, 2026
+## Day 5 December 9, 2026
 
 ### Questions and searches
 I reviewed my research portfolio and organized the evidence supporting my recommended problem. I also reviewed existing approaches and considered the limitations of my research.
